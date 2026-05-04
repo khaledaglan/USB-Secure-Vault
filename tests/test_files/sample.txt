@@ -1,0 +1,16 @@
+This is a sample file for testing the USB Secure Vault encryption system.
+
+The system uses AES-256-GCM encryption with:
+- 256-bit key derived from USB keyfile + serial number
+- 12-byte random nonce per file
+- GCM authentication tag for integrity
+- HMAC-SHA256 for additional integrity verification
+
+Test data:
+Line 1: Hello, Secure Vault!
+Line 2: This file will be encrypted and decrypted.
+Line 3: AES-256-GCM provides both confidentiality and authenticity.
+Line 4: The encryption key is bound to a physical USB device.
+Line 5: Even if files are copied, they cannot be decrypted without the USB.
+
+Secret message: The eagle flies at midnight. 🦅

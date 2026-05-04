@@ -1,0 +1,62 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual Environment
+venv/
+env/
+.venv/
+
+# PyInstaller Build
+build/
+dist/
+*.spec
+
+# Logs
+logs/
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS Files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Sensitive Config (contains password hash, USB serial, etc.)
+config.json
+
+# Documentation (local detailed docs, not needed on GitHub)
+docs/
+scripts/
+
+# Old root-level documentation files (to be deleted)
+DOCS_01_overview_main.md
+DOCS_02_usb_auth.md
+DOCS_03_encryption_backup.md
+DOCS_04_monitor_gui.md
+PROJECT_DOCUMENTATION_PART1.md
+PROJECT_DOCUMENTATION_PART2.md
+
+# Files to delete
+vault_icon - Copy.png
+generate_icon.py
+
+# Byte-compiled / optimized
+*.pyo
+*.pyd
+
+# Distribution / packaging
+*.egg-info/
+*.egg
+
+# Backup files
+*.bak
+*.tmp
